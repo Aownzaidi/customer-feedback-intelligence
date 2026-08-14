@@ -1,0 +1,14 @@
+project:
+  name: customer-feedback-intelligence
+  version: 1.0
+
+sentiment_classes:
+  - positive
+  - neutral
+  - negative
+
+model:
+  default: baseline
+
+database:
+  type: postgresql
