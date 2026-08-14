@@ -14,5 +14,3 @@ __pycache__/
 # Model files
 artifacts/models/
 
-# Data
-data/raw/
